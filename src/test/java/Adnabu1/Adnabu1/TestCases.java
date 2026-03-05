@@ -13,8 +13,9 @@ public class TestCases {
 	     test.openProduct();
 	     test.addToCart();
 	     test.verifyCart();
-	     test.closeBrowser();
+	     test.closeBrowser(); 
 
 	}
 	}
+
 
